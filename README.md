@@ -13,7 +13,7 @@ I'm in the second year of a B.Tech in Computer Science at VIT Chennai, graduatin
 
 <a href="https://github.com/berlinflix/clipboard-sync-windows-android"><img src="assets/winclipsync.svg" width="100%" alt="Illustration: text copied on an Android phone is pasted on a Windows PC over Wi-Fi or Bluetooth"></a>
 
-The Android app is about 66 KB and the Windows app about 84 KB, because both use only what the platform already provides.
+The Android app is about 70 KB and the Windows app about 90 KB, because both use only what the platform already provides.
 
 Java, C#, TLS 1.3 &nbsp;·&nbsp; [Download](https://github.com/berlinflix/clipboard-sync-windows-android/releases/latest) &nbsp;·&nbsp; [Setup guide](https://github.com/berlinflix/clipboard-sync-windows-android/blob/main/SETUP.md) &nbsp;·&nbsp; [Security](https://github.com/berlinflix/clipboard-sync-windows-android/blob/main/SECURITY.md)
 
